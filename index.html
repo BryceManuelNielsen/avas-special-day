@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ava's Special Day</title>
+    <meta name="description" content="A beautiful birthday surprise for the one and only Ava.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Outfit:wght@100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="heart-container"></div>
+
+    <main class="content-wrapper">
+        <header class="hero-section">
+            <h1 class="fade-in">Happy Birthday My Love</h1>
+            <div class="hero-image-container">
+                <img src="assets/images/IMG_0487.PNG" alt="Ava" class="hero-cake glass-card">
+            </div>
+        </header>
+
+        <section class="letter-section">
+            <div class="envelope shadow" id="envelope">
+                <div class="flap"></div>
+                <div class="body"></div>
+                <div class="letter">
+                    <h2>Ava,</h2>
+                    <p id="personal-message">Happy birthday to the most beautiful, intelligent, and inspiring woman I
+                        know. From the moment at our first date, I was captivated by your smile, your laugh, and your
+                        incredible spirit. You bring so much joy and light into my life, and I feel so lucky to have you
+                        by my side. Every day with you is an adventure, and I cherish every moment we share. Thank you
+                        for being you, for loving me, and for making my world a better place. I can't wait to celebrate
+                        you today and make many more memories together. I love you more than words can say.</p>
+                    <p class="signature">- With all my love</p>
+                </div>
+            </div>
+            <p class="instruction">Tap the envelope to open your letter</p>
+        </section>
+
+        <section class="gallery-section">
+            <h2 class="section-title">Cherished Memories</h2>
+            <div class="carousel-container glass-card" id="carousel">
+                <div class="carousel-slide active">
+                    <img src="assets/images/memory1.jpg" alt="Memory 1">
+                    <div class="memory-caption">
+                        <p>Where it all began. ❤️</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/images/memory2.jpg" alt="Memory 3">
+                    <div class="memory-caption">
+                        <p>My favorite place is by your side. ❤️</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/images/memory3.jpg" alt="Memory 4">
+                    <div class="memory-caption">
+                        <p>Trailer Time on the Water.</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/images/memory4.jpg" alt="Memory 5">
+                    <div class="memory-caption">
+                        <p>Always better when we are together.</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/images/memory5.jpg" alt="Memory 6">
+                    <div class="memory-caption">
+                        <p>Always been the cutest! 😎</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/images/4E448392-E655-4922-B651-7942BF4AA0F6.JPG" alt="Memory 7">
+                    <div class="memory-caption">
+                        <p>The most beautiful women in the world.</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/images/IMG_3250.jpg" alt="Memory 8">
+                    <div class="memory-caption">
+                        <p>That beautiful smile. ❤️</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/images/IMG_0722.JPG" alt="Memory 9">
+                    <div class="memory-caption">
+                        <p>Forever and always. 🥂</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/images/IMG_0817.jpg" alt="Memory 10">
+                    <div class="memory-caption">
+                        <p>Another perfect day. ☀️</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/images/IMG_0563.JPG" alt="Memory 11">
+                    <div class="memory-caption">
+                        <p>Just us. ❤️</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/images/IMG_5008.PNG" alt="Memory 12">
+                    <div class="memory-caption">
+                        <p>My favorite person to adventure with</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/images/IMG_9739.JPG" alt="Memory 13">
+                    <div class="memory-caption">
+                        <p>To many more adventures! 🚀</p>
+                    </div>
+                </div>
+
+                <div class="carousel-dots">
+                    <span class="dot active-dot" onclick="currentSlide(0)"></span>
+                    <span class="dot" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                    <span class="dot" onclick="currentSlide(4)"></span>
+                    <span class="dot" onclick="currentSlide(5)"></span>
+                    <span class="dot" onclick="currentSlide(6)"></span>
+                    <span class="dot" onclick="currentSlide(7)"></span>
+                    <span class="dot" onclick="currentSlide(8)"></span>
+                    <span class="dot" onclick="currentSlide(9)"></span>
+                    <span class="dot" onclick="currentSlide(10)"></span>
+                    <span class="dot" onclick="currentSlide(11)"></span>
+                    <span class="dot" onclick="currentSlide(12)"></span>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Made with ❤️ for Ava</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
